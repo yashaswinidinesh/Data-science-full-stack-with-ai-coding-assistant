@@ -1,0 +1,53 @@
+{
+  "n_customers": 440,
+  "chosen_k": 3,
+  "silhouette_at_chosen_k": 0.3197210315344843,
+  "cluster_sizes": {
+    "0": 140,
+    "1": 204,
+    "2": 96
+  },
+  "cluster_profile_avg_spend": {
+    "0": {
+      "Fresh": 14859.0,
+      "Grocery": 2569.0,
+      "Milk": 1460.0,
+      "Frozen": 4220.0,
+      "Detergents_Paper": 442.0,
+      "Delicassen": 1857.0
+    },
+    "1": {
+      "Fresh": 8123.0,
+      "Grocery": 4733.0,
+      "Milk": 2847.0,
+      "Frozen": 1660.0,
+      "Detergents_Paper": 1135.0,
+      "Delicassen": 911.0
+    },
+    "2": {
+      "Fresh": 20303.0,
+      "Grocery": 18921.0,
+      "Milk": 9718.0,
+      "Frozen": 5987.0,
+      "Detergents_Paper": 7012.0,
+      "Delicassen": 2539.0
+    }
+  },
+  "alignment_with_known_channels": {
+    "0": {
+      "Horeca (Hotel/Restaurant/Cafe)": 135,
+      "Large Grocery Chain": 3,
+      "Small Retail": 2
+    },
+    "1": {
+      "Horeca (Hotel/Restaurant/Cafe)": 25,
+      "Large Grocery Chain": 1,
+      "Small Retail": 178
+    },
+    "2": {
+      "Horeca (Hotel/Restaurant/Cafe)": 0,
+      "Large Grocery Chain": 96,
+      "Small Retail": 0
+    }
+  }
+}

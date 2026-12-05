@@ -1,0 +1,19 @@
+{
+  "series_length_days": 730,
+  "test_horizon_days": 60,
+  "model_results": {
+    "NaiveSeasonal": {
+      "MAE": 24.31,
+      "MAPE": 8.54
+    },
+    "HoltWinters": {
+      "MAE": 31.93,
+      "MAPE": 10.95
+    },
+    "GradientBoosting": {
+      "MAE": 29.27,
+      "MAPE": 10.05
+    }
+  },
+  "best_model_by_mape": "NaiveSeasonal"
+}
