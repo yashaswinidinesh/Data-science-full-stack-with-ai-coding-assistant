@@ -17,6 +17,19 @@ the video, with real metrics and real generated plots (no copied code).
 
 See [`PROMPTS.md`](./PROMPTS.md) for every prompt I used with Claude to build this.
 
+Each project also ships as a **tunable Colab notebook** — open it, edit the
+parameters cell, and re-run with no local setup:
+
+| Project | Script | Colab |
+|---|---|---|
+| Customer Segmentation | `01_customer_segmentation/segmentation.py` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yashaswinidinesh/Data-science-full-stack-with-ai-coding-assistant/blob/main/01_customer_segmentation/segmentation_colab.ipynb) |
+| Anomaly Detection | `02_anomaly_detection/anomaly.py` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yashaswinidinesh/Data-science-full-stack-with-ai-coding-assistant/blob/main/02_anomaly_detection/anomaly_colab.ipynb) |
+| Time Series Forecasting | `03_timeseries_forecasting/forecasting.py` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yashaswinidinesh/Data-science-full-stack-with-ai-coding-assistant/blob/main/03_timeseries_forecasting/forecasting_colab.ipynb) |
+
+Each notebook has a **"🔧 Tunable parameters"** cell near the top (e.g. number
+of clusters, fraud rate, forecast horizon, lag features) — change a value and
+hit *Runtime → Run all* to see the plots and metrics update.
+
 ---
 
 ## 📺 Video Walkthrough
@@ -106,14 +119,17 @@ stdout.
 ├── PROMPTS.md                     # every prompt used to build this
 ├── 01_customer_segmentation/
 │   ├── segmentation.py
+│   ├── segmentation_colab.ipynb   # tunable Colab version
 │   ├── data/
 │   └── outputs/
 ├── 02_anomaly_detection/
 │   ├── anomaly.py
+│   ├── anomaly_colab.ipynb        # tunable Colab version
 │   ├── data/
 │   └── outputs/
 └── 03_timeseries_forecasting/
     ├── forecasting.py
+    ├── forecasting_colab.ipynb    # tunable Colab version
     ├── data/
     └── outputs/
 ```
