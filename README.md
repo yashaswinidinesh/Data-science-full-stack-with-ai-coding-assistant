@@ -34,7 +34,7 @@ hit *Runtime → Run all* to see the plots and metrics update.
 
 ## 📺 Video Walkthrough
 
-**[Add your YouTube link here after recording]**
+**[Watch the demo](https://drive.google.com/drive/folders/1C0nlFAfcKm9_Rer9crjiwwLTiT-7SlDg?usp=share_link)**
 
 The video walks through, for each project: the business problem, the data,
 the modeling choices, the evaluation metrics, and a tour of the generated
